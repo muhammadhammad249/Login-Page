@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+background: linear-gradient(rgba(88,28,135,0.7), rgba(168,85,247,0.7)),
+            url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+background-size: cover;
+background-position: center;
+
+.wrapper {
+  width: 420px;
+  padding: 30px 40px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(15px);
+
+  color: #fff;
+}
+
+.wrapper h1 {
+  font-size: 36px;
+  text-align: center;
+}
+
+.input-box {
+  width: 100%;
+  height: 50px;
+  margin: 25px 0;
+}
+
+.input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 40px;
+  outline: none;
+  color: #fff;
+  padding: 0 20px;
+}
+
+.input-box input::placeholder {
+  color: #ddd;
+}
+
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: -10px 0 15px;
+}
+
+.remember-forgot a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.btn {
+  width: 100%;
+  height: 45px;
+  border: none;
+  border-radius: 40px;
+  background: #fff;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.register-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-link a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+}
